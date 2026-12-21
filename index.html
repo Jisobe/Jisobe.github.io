@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jennifer Isobe, software engineer</title>
+<meta name="description" content="Navy nuclear veteran and software engineer working toward ML systems and AI hardware.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow-condensed@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow-condensed@5/700.css">
+<style>
+:root{--hull:#12283F;--felt:#1D5C63;--fog:#EEF2F4;--ink:#16222E;--brass:#E3A72F;--line:#C5D1D9}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:400 1.08rem/1.6 Barlow,system-ui,sans-serif;background:var(--fog);color:var(--ink)}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;line-height:1.05}
+h1{font-size:clamp(3.4rem,9vw,6.4rem)}
+h2{font-size:clamp(2.2rem,5vw,3.2rem);margin-bottom:1.5rem}
+h3{font-size:1.7rem}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+.wrap{max-width:1100px;margin:auto;padding:0 24px}
+.dark{background:var(--hull);color:#fff}
+nav{display:flex;gap:28px;justify-content:flex-end;padding:20px 0;flex-wrap:wrap}
+nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:1fr 1.05fr;gap:48px;align-items:center;padding:32px 0 72px}
+.hero p{font-size:1.25rem;max-width:30ch;margin-top:20px;color:#C9D7E3}
+.tray{background:var(--felt);border-radius:18px;padding:22px}
+.dice{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;padding:26px 0 8px}
+.die{position:relative;aspect-ratio:1;border:0;background:none;cursor:pointer;padding:9%}
+.die svg{width:100%;display:block}
+.die::after{content:"";position:absolute;inset:0;border:2px solid var(--brass)}
+.die b{position:absolute;left:0;bottom:100%;background:var(--brass);color:var(--hull);font-size:.85rem;padding:0 8px;line-height:1.5}
+.die[aria-pressed=true]::after{border-width:5px;border-color:#fff}
+.die[aria-pressed=true] b{background:#fff}
+.rolling svg{animation:tumble .45s ease-out}
+.rolling::after,.rolling b{opacity:0}
+@keyframes tumble{from{transform:rotate(-200deg) scale(.7)}}
+.controls{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin:18px 0}
+.controls button{font:600 1.1rem Barlow,sans-serif;background:var(--brass);color:var(--hull);border:0;border-radius:8px;padding:10px 26px;cursor:pointer}
+.scores{list-style:none;border-top:1px solid #ffffff44}
+.scores li{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid #ffffff22}
+.note{font-size:.92rem;margin-top:12px;color:#D5E5E6}
+section{padding:80px 0}
+.project{display:grid;grid-template-columns:1fr 1.4fr;gap:32px;padding:36px 0;border-top:2px solid var(--line)}
+.project small{display:block;font-size:1rem;margin-top:8px}
+.project p+p{margin-top:12px}
+.bars{margin-top:22px}
+.bar{display:grid;grid-template-columns:70px 1fr 56px;gap:12px;align-items:center;margin-top:8px}
+.bar i{display:block;height:18px;background:var(--felt);width:var(--w)}
+.stack{display:grid;grid-template-columns:1fr 1.2fr;gap:40px}
+.layers button{display:block;width:100%;text-align:left;font:700 1.6rem "Barlow Condensed",sans-serif;padding:16px 20px;border:2px solid var(--hull);border-bottom:0;background:none;color:var(--ink);cursor:pointer}
+.layers button:last-child{border-bottom:2px solid var(--hull)}
+.layers button[aria-selected=true]{background:var(--hull);color:#fff}
+#panel h3{margin-bottom:14px}#panel p{margin-bottom:14px;max-width:60ch}
+.path{list-style:none}
+.path li{display:grid;grid-template-columns:200px 1fr;gap:24px;padding:20px 0;border-top:1px solid #ffffff33}
+.path strong{font:700 1.5rem "Barlow Condensed",sans-serif;color:var(--brass)}
+footer{padding:64px 0}
+@media(max-width:820px){.hero,.project,.stack{grid-template-columns:1fr}.path li{grid-template-columns:1fr;gap:4px}nav{justify-content:flex-start;gap:18px}.dice{gap:6px}.tray{padding:14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rolling svg{animation:none}}
+</style>
+</head>
+<body>
+<header class="dark"><div class="wrap">
+  <nav aria-label="Sections"><a href="#work">Projects</a><a href="#direction">Direction</a><a href="#path">Background</a><a href="https://github.com/Jisobe">GitHub</a></nav>
+  <div class="hero">
+    <div>
+      <h1>Jennifer Isobe</h1>
+      <p>I ran reactor plant chemistry and machinery in the Navy. Now I lead software development and study how machine learning runs, down to the hardware.</p>
+    </div>
+    <div class="tray">
+      <h3>Roll the dice. The page reads them.</h3>
+      <div class="dice" id="dice"></div>
+      <div class="controls"><button id="roll">Roll dice</button><span id="left" aria-live="polite"></span></div>
+      <ul class="scores" id="scores" aria-live="polite"></ul>
+      <p class="note">Tap a die to keep it. This is a browser sketch of my RollCall project: the real one reads photos of physical dice, this one already knows what it rolled.</p>
+    </div>
+  </div>
+</div></header>
+
+<main>
+<section id="work"><div class="wrap">
+  <h2>Projects</h2>
+  <article class="project">
+    <div><h3>RollCall</h3><small>Computer vision and accessibility<br>Python, OpenCV, custom CNN, YOLO</small></div>
+    <div>
+      <p>A dice reading and scoring aid for Yahtzee, designed with older adults in mind. I built a CNN from scratch and measured it against YOLO.</p>
+      <p>The lesson: good classification did not mean good results. A 41-point gap separated classification from end-to-end accuracy, because detection was missing dice. Adding a single-stage YOLO26 model and debugging its non-maximum suppression closed most of it.</p>
+      <div class="bars" role="img" aria-label="End-to-end accuracy rose from about 52 percent to about 98 percent">
+        <div class="bar"><span>Before</span><span><i style="--w:52%"></i></span><span>~52%</span></div>
+        <div class="bar"><span>After</span><span><i style="--w:98%"></i></span><span>~98%</span></div>
+      </div>
+      <p>End-to-end accuracy. The dataset has more than 700 images across a 162-cell factorial design.</p>
+    </div>
+  </article>
+  <article class="project">
+    <div><h3>QuestLog</h3><small>Senior design team project<br>Django REST, Docker, GitHub Actions</small></div>
+    <div><p>A full-stack board game platform. My part covered the backend, the recommendation engine, authentication and the CI/CD pipeline.</p>
+    <p>The project took 1st place in the Senior Design 1 category at the Wichita State Engineering Open House.</p></div>
+  </article>
+  <article class="project">
+    <div><h3>Fish classification and segmentation</h3><small>Coursework<br>PyTorch, OpenCV</small></div>
+    <div><p>Classified six fish species from an imbalanced dataset, with stratified splits, early stopping and a 36-configuration grid search. Segmentation work raised IoU from 0.09 to 0.23.</p></div>
+  </article>
+</div></section>
+
+<section id="direction" style="background:#fff"><div class="wrap">
+  <h2>Working down the stack</h2>
+  <div class="stack">
+    <div class="layers" role="tablist" aria-label="Layers"></div>
+    <div id="panel" role="tabpanel" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<section id="path" class="dark"><div class="wrap">
+  <h2>Background</h2>
+  <ol class="path">
+    <li><strong>U.S. Navy, six years</strong><span>Nuclear Machinist Mate and Engineering Laboratory Technician.</span></li>
+    <li><strong>Code Platoon</strong><span>Full-stack software bootcamp.</span></li>
+    <li><strong>Since September 2025</strong><span>Onsite Lead Developer through Ennovar. Django, React, PostgreSQL, Redis, Celery and Jenkins. I plan sprints, review code, set team standards and onboard student engineers.</span></li>
+    <li><strong>Summer 2026</strong><span>Data analytics in operations support at Textron Aviation, through Ennovar: KPIs and Power BI reporting.</span></li>
+    <li><strong>Wichita State University</strong><span>B.S. Computer Science, December 2026. M.S. Computer Science (AI/ML) expected December 2027. 4.0 GPA.</span></li>
+  </ol>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <h2>Get in touch</h2>
+  <p>Find my code at <a href="https://github.com/Jisobe">github.com/Jisobe</a>.</p>
+</div></footer>
+
+<script>
+const PIPS={1:[4],2:[0,8],3:[0,4,8],4:[0,2,6,8],5:[0,2,4,6,8],6:[0,2,3,5,6,8]};
+let vals=[5,3,6,2,4],held=[0,0,0,0,0],rolls=2;
+const $=id=>document.getElementById(id);
+const face=v=>`<svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="18" fill="#F4F7F8"/>${PIPS[v].map(p=>`<circle cx="${24+p%3*26}" cy="${24+Math.floor(p/3)*26}" r="9" fill="#12283F"/>`).join('')}</svg>`;
+function scores(d){
+  const c=[0,0,0,0,0,0,0];d.forEach(v=>c[v]++);
+  const sum=d.reduce((a,b)=>a+b),max=Math.max(...c),has=s=>[...s].every(n=>c[n]);
+  const s=[['Yahtzee',max==5?50:0],['Large straight',has('12345')||has('23456')?40:0],['Small straight',has('1234')||has('2345')||has('3456')?30:0],['Full house',c.includes(3)&&c.includes(2)?25:0],['Four of a kind',max>=4?sum:0],['Three of a kind',max>=3?sum:0],['Chance',sum]];
+  ['Ones','Twos','Threes','Fours','Fives','Sixes'].forEach((n,i)=>s.push([n,c[i+1]*(i+1)]));
+  return s.filter(x=>x[1]).sort((a,b)=>b[1]-a[1]).slice(0,3);
+}
+const btns=vals.map((_,i)=>{const b=document.createElement('button');b.className='die';b.onclick=()=>{held[i]^=1;draw()};$('dice').append(b);return b});
+function draw(){
+  btns.forEach((b,i)=>{b.innerHTML=face(vals[i])+`<b>${vals[i]}</b>`;b.setAttribute('aria-pressed',!!held[i]);b.setAttribute('aria-label',`Die showing ${vals[i]}${held[i]?', kept':''}`)});
+  $('left').textContent=rolls?`${rolls} roll${rolls>1?'s':''} left this turn`:'Turn over';
+  $('roll').textContent=rolls?'Roll dice':'New turn';
+  $('scores').innerHTML=scores(vals).map(([n,p])=>`<li><span>${n}</span><span>${p} points</span></li>`).join('');
+}
+$('roll').onclick=()=>{
+  if(!rolls){rolls=3;held=[0,0,0,0,0]}
+  rolls--;
+  btns.forEach((b,i)=>{b.classList.remove('rolling');if(!held[i]){vals[i]=1+Math.floor(Math.random()*6);void b.offsetWidth;b.classList.add('rolling');setTimeout(()=>b.classList.remove('rolling'),460)}});
+  draw();
+};
+draw();
+
+const LAYERS=[
+ ['Applications','Where I work today','Backends, interfaces and the delivery pipelines that ship them.','Django, React, PostgreSQL, Redis, Celery, Docker, Jenkins, GitHub Actions'],
+ ['Cloud and infrastructure','Where I\'m growing','Reliability, operations and distributed systems. I\'m planning a small homelab cluster from spare machines.','Security+, Network+, Oracle OCI AI Foundations Associate'],
+ ['ML systems','Where I\'m headed','Making models fast and dependable, including for quantitative finance.','PyTorch, OpenCV, YOLO. Spring 2027: advanced algorithms, quantitative finance, time series econometrics'],
+ ['Silicon','What I\'m building toward','Computer architecture, AI hardware and hardware security.','Coursework in hardware security, Verilog and FPGA, C++']];
+const list=document.querySelector('.layers');
+function pick(i){
+  [...list.children].forEach((b,j)=>b.setAttribute('aria-selected',i==j));
+  const [,t,p,k]=LAYERS[i];$('panel').innerHTML=`<h3>${t}</h3><p>${p}</p><p><strong>${k}</strong></p>`;
+}
+LAYERS.forEach((l,i)=>{const b=document.createElement('button');b.role='tab';b.textContent=l[0];b.onclick=()=>pick(i);list.append(b)});
+pick(0);
+</script>
+</body>
+</html>
