@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Jennifer Isobe, software engineer</title>
+<title>Jennifer Isobe, Software Engineer</title>
 <meta name="description" content="Navy nuclear veteran and software engineer working toward ML systems and AI hardware.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/600.css">
@@ -81,11 +81,11 @@ section+section{padding-top:0}
 </head>
 <body>
 <header><div class="wrap">
-  <nav aria-label="Sections"><a href="#quant">Quant</a><a href="#work">Projects</a><a href="#direction">Direction</a><a href="#path">Background</a><a href="https://github.com/Jisobe">GitHub</a><button id="theme" type="button"></button></nav>
+  <nav aria-label="Sections"><a href="#quant">Quant</a><a href="#work">Projects</a><a href="#direction">Direction</a><a href="#path">Background</a><a href="https://github.com/Jisobe">GitHub</a><a href="https://www.linkedin.com/in/jennifer-isobe">LinkedIn</a><a href="mailto:jennifer.isobe@gmail.com">Email</a><button id="theme" type="button"></button></nav>
   <div class="hero">
     <div>
       <h1>Jennifer Isobe</h1>
-      <p>Software lead and Navy nuclear veteran, working toward quantitative software engineering and trading.</p>
+      <p>Lead Software Engineer and Navy Nuclear veteran, working toward quantitative software and machine learning engineering.</p>
     </div>
     <div class="tray plate">
       <h3>Roll the dice. The page reads them.</h3>
@@ -100,7 +100,7 @@ section+section{padding-top:0}
 
 <main>
 <section id="quant"><div class="wrap">
-  <h2>Quant software engineering and trading</h2>
+  <h2>Quantitative software and machine learning engineering</h2>
   <p class="sub">This is the path I am aiming for: building fast, trustworthy systems and making decisions under uncertainty, with machine learning understood down to the hardware.</p>
   <div class="duo">
     <div class="plate"><h3>What I bring</h3><ul>
@@ -137,6 +137,7 @@ section+section{padding-top:0}
         <div class="bar"><span>After</span><span><i style="--w:98%"></i></span><span>~98%</span></div>
       </div>
       <p>End-to-end accuracy. The dataset has more than 700 images across a 162-cell factorial design.</p>
+      <a href="https://github.com/Jisobe/JenniferIsobe-CS898BA-Project">View code</a>
     </div>
   </article>
   <article class="project plate">
@@ -164,11 +165,13 @@ section+section{padding-top:0}
 <section id="path"><div class="wrap">
   <h2>Background</h2>
   <ol class="path plate">
-    <li><strong>U.S. Navy, six years</strong><span>Nuclear Machinist Mate and Engineering Laboratory Technician.</span></li>
+    <li><strong>U.S. Navy, six years</strong><span>Nuclear Machinist Mate and Engineering Laboratory Technician.<br>
+      Chief Reactor Watch, 3M Workcenter and Quality Assurance Supervisor, Fleet Maintenance Planner</span></li>
     <li><strong>Code Platoon</strong><span>Full-stack software bootcamp.</span></li>
-    <li><strong>Since September 2025</strong><span>Onsite Lead Developer through Ennovar. Django, React, PostgreSQL, Redis, Celery and Jenkins. I plan sprints, review code, set team standards and onboard student engineers.</span></li>
-    <li><strong>Summer 2026</strong><span>Data analytics in operations support at Textron Aviation, through Ennovar: KPIs and Power BI reporting.</span></li>
-    <li><strong>Wichita State University</strong><span>B.S. Computer Science, December 2026. M.S. Computer Science (AI/ML) expected December 2027. 4.0 GPA.</span></li>
+    <li><strong>Onsite Lead Developer</strong><span>Kansas Fiber Network through Ennovar since September 2025. Django, React, PostgreSQL, Redis, Celery and Jenkins. I plan sprints, review code, set team standards and onboard student engineers.</span></li>
+    <li><strong>Data analytics in operations support</strong><span>Textron Aviation through Ennovar, summer 2026: KPIs and Power BI reporting.</span></li>
+    <li><strong>Wichita State University</strong><span>B.S. Computer Science, December 2026 **Summa Cum Laude 4.0/4.0 GPA**<br>
+      M.S. Computer Science (AI/ML and Fintech focus) expected December 2027. **4.0/4.0 GPA**</span></li>
   </ol>
 </div></section>
 </main>
@@ -220,10 +223,10 @@ new MutationObserver(label).observe(root,{attributeFilter:['data-theme']});
 label();
 
 const LAYERS=[
- ['Applications','Where I work today','Backends, interfaces and the delivery pipelines that ship them.','Django, React, PostgreSQL, Redis, Celery, Docker, Jenkins, GitHub Actions'],
+ ['Applications','Where I work today','Backends, Frontends, integration and the delivery pipelines that ship them.','Django, React (Next.js), PostgreSQL, Redis, Celery, Docker, Jenkins, GitHub Actions'],
  ['Cloud and infrastructure','Where I\'m growing','Reliability, operations and distributed systems. I\'m planning a small homelab cluster from spare machines.','Security+, Network+, Oracle OCI AI Foundations Associate'],
- ['ML systems','Where I\'m headed','Making models fast and dependable, including for quantitative finance.','Built so far with PyTorch, scikit-learn, OpenCV, YOLO and local language models'],
- ['Silicon','What I plan to teach myself','Computer architecture, AI hardware and hardware security.','Planned self-study: FPGA, Verilog and computer architecture']];
+ ['ML systems','Where I\'m headed','Making models fast, dependable, and secure, including for quantitative finance.','Built so far with PyTorch, scikit-learn, OpenCV, YOLO and local language models'],
+ ['Silicon','What I plan to teach myself','Computer architecture, AI hardware, finance, trading and hardware security.','Planned self-study: FPGA, Verilog and computer architecture, quantitative finance']];
 const list=document.querySelector('.layers');
 function pick(i){
   [...list.children].forEach((b,j)=>b.setAttribute('aria-selected',i==j));
