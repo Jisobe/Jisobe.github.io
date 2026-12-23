@@ -3,41 +3,74 @@
   <img src="banner-light.svg" width="100%" alt="Jennifer Isobe. From reactor plants to machine learning systems.">
 </picture>
 
-I'm a lead Software Engineer and Navy Nuclear veteran working toward **Quantitative Software and Machine Learning Engineering**, with understanding and optimization down to the hardware level.
+# jenisobetech.com
 
-**[Portfolio site](https://jisobe.github.io/jisobe/) · [LinkedIn](https://www.linkedin.com/in/jennifer-isobe) · [Email](mailto:jennifer.isobe@gmail.com)**
+The source for my portfolio site, **[www.jenisobetech.com](https://www.jenisobetech.com)**: who I am, the projects I'm proudest of, and where I'm headed next.
 
----
+![HTML](https://img.shields.io/badge/HTML-single_page-0F172A?logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-light_and_dark-0F766E?logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-no_framework-10B981?logo=javascript&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/hosted_on-GitHub_Pages-0B0F19?logo=github&logoColor=white)
 
-### Projects
+## What's on the site
 
-| Project | What it is | Worth knowing |
-| --- | --- | --- |
-| [**Network fault diagnosis**](https://github.com/Jisobe/net_detect) | Fault detection plus cited, local-LLM remediation reports | Leakage-safe evaluation; 0.67 fault F1 on held-out data |
-| [**QuestLog**](https://github.com/CS598SeniorDesign/CS598-Project) ([live](https://questlogstats.me)) | Team-built board game platform. My part: backend, recommendations, auth, CI/CD | 1st place, Senior Design 1, WSU Engineering Open House |
-| [**RollCall**](https://github.com/Jisobe/JenniferIsobe-CS898BA-Project) | Reads and scores Yahtzee dice, designed with older adults in mind | End-to-end accuracy from about 52% to 98% with a YOLO26 model |
-| [**Visual quality inspection**](https://github.com/CS-770-Group-Project/visual_quality_inspection) | Team project classifying cast parts as good or defective | Caught 114 of 117 defects in testing |
-| [**HealthChart**](https://github.com/Jisobe/cs665_project3) | Patient charting app in Flask | Normalized relational database |
-| [**Mybrary**](https://github.com/Jisobe/mybrary) | Home library app in Django and React | My first fullstack project. Lending, wishlists and friends |
+- **A sticky header** with section links, which folds into a menu button on phones.
+- **A dice tray you can play with.** Roll five dice, keep the ones you like, and the page scores the roll and shows the expected best score for your next roll. It's a browser sketch of [RollCall](https://github.com/Jisobe/RollCall), my computer vision project that reads photos of real dice.
+- **At-a-glance stats** that count up as they scroll into view.
+- **Where I do my best work:** quantitative software, systems and software engineering, and ML/AI engineering.
+- **A project carousel.** Step through it with the arrows, the project chips, the arrow keys or a swipe. Each card has a short write-up, the key numbers as chips or bars, and an image from its repo:
 
----
+  | Project | Repo |
+  | --- | --- |
+  | Network fault diagnosis (ML + RAG) | [net_detect](https://github.com/Jisobe/net_detect) |
+  | RollCall dice reader | [RollCall](https://github.com/Jisobe/RollCall) |
+  | QuestLog board game platform (team) | [CS598-Project](https://github.com/CS598SeniorDesign/CS598-Project) |
+  | Admissions chatbot (RAG) | [data-science-ml-genai](https://github.com/Jisobe/data-science-ml-genai) |
+  | Visual quality inspection (team) | [visual_quality_inspection](https://github.com/CS-770-Group-Project/visual_quality_inspection) |
+  | Fish species classifier | [computer_vision](https://github.com/Jisobe/computer_vision) |
+  | HealthChart clinical charting app | [health-chart](https://github.com/Jisobe/health-chart) |
+  | Mybrary home library catalog | [mybrary](https://github.com/Jisobe/mybrary) |
 
-### Toolbox
+- **Working down the stack:** where I work today, and the layers I'm learning, from applications down to silicon.
+- **Background:** six years on Navy reactor plants, Code Platoon, cybersecurity team lead, my role as Onsite Lead Software Engineer at Kansas Fiber Network, Textron Aviation and Wichita State.
+- **Resume:** view either PDF in a new tab or download it, the one-page resume or the full CV.
+- **A contact bubble** in the corner that opens my email (with a copy button), LinkedIn and resume.
 
-| System | Equipment |
-| --- | --- |
-| Build | `Python` `Django` `React` `C++` |
-| Data | `PostgreSQL` `Redis` `Celery` `Power BI` |
-| ML and vision | `PyTorch` `scikit-learn` `OpenCV` `YOLO` `Ollama` |
-| Ship and run | `Docker` `GitHub Actions` `Jenkins` `Jira` `Confluence` |
-| Certified | `CompTIA Security+` `CompTIA Network+` `Oracle OCI AI Foundations Associate` |
+## How it's built
 
----
+The whole site is one hand-written `index.html` with inline CSS and JavaScript. There's no framework or build step, so what's in this repo is exactly what's served.
 
-### Now and next
+- **Palette:** slate white `#F8FAFC`, navy `#0F172A` and deep teal `#0F766E` in light mode; obsidian `#0B0F19` and emerald `#10B981` in dark mode.
+- **Light and dark mode** follow your system setting, and the toggle remembers your choice.
+- **Small touches:** cards lift on hover, images zoom slightly, dice wobble and the nav underlines the section you're reading. External links open in a new tab.
+- **Accessible by default:** keyboard focus outlines, ARIA labels on the interactive pieces, and no animation when your system asks for reduced motion. Without JavaScript, all content still shows.
+- **Fonts:** [Barlow and Barlow Condensed](https://fontsource.org/fonts/barlow), loaded from jsDelivr.
 
-- **Target:** Quantitative Software and ML Engineering
-- M.S. Computer Science (AI/ML) at Wichita State, expected December 2027
-- Spring 2027: advanced algorithms, quantitative finance, time series econometrics
-- Self-study in fintech and quantitative trading
-- Planned self-study: computer architecture, FPGA, Verilog, hardware security
+```text
+Jisobe.github.io/
+├── index.html              # the entire site
+├── banner-light.svg        # README banner, light theme
+├── banner-dark.svg         # README banner, dark theme
+├── images/linkedin-cover.* # LinkedIn cover, also the link preview image
+├── images/projects/        # project screenshots and figures, plus the QuestLog logo
+├── docs/                   # resume PDFs: one-page resume and full CV
+└── CNAME                   # custom domain: www.jenisobetech.com
+```
+
+## Run it locally
+
+```bash
+git clone https://github.com/Jisobe/Jisobe.github.io.git
+cd Jisobe.github.io
+python3 -m http.server 8000
+```
+
+Then open `http://localhost:8000`. Opening `index.html` straight from disk works too.
+
+## Deployment
+
+GitHub Pages serves the `main` branch of this repo, and the `CNAME` file points it at `www.jenisobetech.com`. Every push to `main` goes live within a minute or two.
+
+## Get in touch
+
+[Email](mailto:jennifer.isobe@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jennifer-isobe) · [GitHub](https://github.com/Jisobe)

@@ -1,0 +1,4 @@
+.DS_Store
+# Word drafts stay local; only the exported PDFs are published
+docs/*.docx
+docs/~$*
