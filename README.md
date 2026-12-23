@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
-  <img src="banner-light.svg" width="100%" alt="Jennifer Isobe. From reactor plants to machine learning systems.">
+  <source media="(prefers-color-scheme: dark)" srcset="./images/banner-dark.svg">
+  <img src="./images/banner-light.svg" width="100%" alt="Jennifer Isobe. From reactor plants to machine learning systems.">
 </picture>
 
 # jenisobetech.com
