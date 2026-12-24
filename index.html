@@ -163,6 +163,10 @@ section+section{padding-top:0}
 .doc:hover{transform:translateY(-4px);border-color:var(--accent);box-shadow:var(--shadow)}
 .doc p{color:var(--mute)}
 .doc .cta{margin-top:8px}
+.link-card{text-decoration:none;color:inherit}
+.link-card .big{width:34px;height:34px;color:var(--accent)}
+.link-card .go{display:inline-flex;align-items:center;gap:6px;margin-top:auto;padding-top:6px;color:var(--accent);font-weight:700}
+.link-card .go .icon{transition:transform .2s}.link-card:hover .go .icon{transform:translateX(4px)}
 
 /* Footer */
 footer{padding:72px 0 40px;border-top:1px solid var(--line);background:var(--plate);scroll-margin-top:64px}
@@ -229,6 +233,8 @@ footer{padding:72px 0 40px;border-top:1px solid var(--line);background:var(--pla
   <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a1 1 0 0 1 1-1h10"/></symbol>
   <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
   <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M8 7h7"/></symbol>
+  <symbol id="i-map" viewBox="0 0 24 24"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></symbol>
   <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
   <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
 </svg>
@@ -241,6 +247,7 @@ footer{padding:72px 0 40px;border-top:1px solid var(--line);background:var(--pla
     <ul id="menu">
       <li><a href="#focus">Focus</a></li>
       <li><a href="#work">Projects</a></li>
+      <li><a href="#notes">Notes</a></li>
       <li><a href="#direction">Direction</a></li>
       <li><a href="#path">Background</a></li>
       <li><a href="#resume">Resume</a></li>
@@ -285,7 +292,7 @@ footer{padding:72px 0 40px;border-top:1px solid var(--line);background:var(--pla
   <div class="tri">
     <div class="area plate reveal"><svg class="icon" aria-hidden="true"><use href="#i-bolt"/></svg><h3>Quantitative software</h3>
       <p>Fast, correct systems for markets and decisions under uncertainty. Features that use only past data, with tests that enforce it, and coursework in quantitative finance and time series econometrics.</p>
-      <a href="https://github.com/Jisobe/projects" target="_blank" rel="noopener noreferrer">See the roadmap</a></div>
+      <a href="projects/">See the roadmap</a></div>
     <div class="area plate reveal"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg><h3>Systems and software engineering</h3>
       <p>Backends, data pipelines and the CI/CD that ships them, with tests, code review and team standards. Six years of procedure-driven work on reactor plants taught me to build things that don't fail quietly.</p>
       <a href="#path">See my background</a></div>
@@ -396,7 +403,20 @@ footer{padding:72px 0 40px;border-top:1px solid var(--line);background:var(--pla
       <button class="arrow" id="next" type="button" aria-label="Next project"><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button>
     </div>
   </div>
-  <p class="more">More, including my earliest bootcamp work, is on <a href="https://github.com/Jisobe" target="_blank" rel="noopener noreferrer">GitHub</a>. What I'm building next is in my <a href="https://github.com/Jisobe/projects" target="_blank" rel="noopener noreferrer">project roadmap</a>.</p>
+  <p class="more">More, including my earliest bootcamp work, is on <a href="https://github.com/Jisobe" target="_blank" rel="noopener noreferrer">GitHub</a>. What I'm building next is in my <a href="projects/">project roadmap</a>.</p>
+</div></section>
+
+<section id="notes"><div class="wrap">
+  <h2 class="reveal">Notes and roadmap</h2>
+  <p class="sub reveal">Two companion sites, in the same colors as this one: what I'm learning, and what I plan to build.</p>
+  <div class="docs">
+    <a class="doc plate reveal link-card" href="notes/"><svg class="icon big" aria-hidden="true"><use href="#i-book"/></svg><h3>Study notes</h3>
+      <p>Computer science, math and electronics in my own words, with worked examples, diagrams and math that renders. Searchable, with sources credited on every page.</p>
+      <span class="go">Read the notes <svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></span></a>
+    <a class="doc plate reveal link-card" href="projects/"><svg class="icon big" aria-hidden="true"><use href="#i-map"/></svg><h3>Project roadmap</h3>
+      <p>74 project ideas across quant, systems, hardware and ML, each with a summary and a status. Now building: a C++ limit order book and matching engine.</p>
+      <span class="go">See the roadmap <svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></span></a>
+  </div>
 </div></section>
 
 <section id="direction"><div class="wrap">

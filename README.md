@@ -31,6 +31,7 @@ The source for my portfolio site, **[www.jenisobetech.com](https://www.jenisobet
   | HealthChart clinical charting app | [health-chart](https://github.com/Jisobe/health-chart) |
   | Mybrary home library catalog | [mybrary](https://github.com/Jisobe/mybrary) |
 
+- **Notes and roadmap:** cards linking to my [notes site](https://www.jenisobetech.com/notes/) ([repo](https://github.com/Jisobe/notes)) and [project roadmap](https://www.jenisobetech.com/projects/) ([repo](https://github.com/Jisobe/projects)). Both are [Zensical](https://zensical.org) sites in their own repos, styled to match, and GitHub Pages serves them under this domain.
 - **Working down the stack:** where I work today, and the layers I'm learning, from applications down to silicon.
 - **Background:** six years on Navy reactor plants, Code Platoon, cybersecurity team lead, my role as Onsite Lead Software Engineer at Kansas Fiber Network, Textron Aviation and Wichita State.
 - **Resume:** view either PDF in a new tab or download it, the one-page resume or the full CV.
